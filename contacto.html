@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Return Point</title>
+  <link href="css/estilos.css" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="js/script.js" defer></script>
+</head>
+
+
+<body>
+  <header class="header">
+
+    
+
+    <nav class="navbar">
+      <div class="logo-navbar">
+        <img src="imagenes/logoRP.png" alt="Logo pequeño">
+      </div>
+
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <ul class="menu" id="menu">
+        <li class="menu-item"><a href="index.html">Inicio</a></li>
+        <li class="menu-item"><a href="ensayos.html">Ensayos</a></li>
+        <li class="menu-item"><a href="escriturapersonal.html">Escritura personal</a></li>
+        <li class="menu-item"><a href="miperfil.html">Mi perfil</a></li>
+        <li class="menu-item"><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="margen">
+
+ <section class="intro">
+       <h2 class="returnpoint"><span class="bold">Contacto.</span> Estamos para escucharte</h2>
+ 
+
+      
+
+      <form id="form-contacto" class="formulario">
+        <div class="campo">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" required>
+        </div>
+
+        <div class="campo">
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="campo">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+        </div>
+
+        <button type="submit" class="btn-enviar">Enviar mensaje</button>
+
+        <p id="mensaje-exito" class="mensaje-exito">¡Gracias por contactarte! Te responderemos pronto.</p>
+      </form>
+    </section>
+  </main>
+
+ <footer>
+    <div class="footerbox"> 
+     <a href="terminosycondiciones.html">Terminos y condiciones</a>
+     <a href="contacto.html">Contacto</a>
+     <a href="politicasdeprivacidad.html">Politicas de privacidad</a>
+    </div> 
+     <p>Copyright2025Returnpoint. Todos los derechos reservados.</p>
+ </footer>
+    <script src="js/menu.js"></script>
+</body>
+</html>
+
